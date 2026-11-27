@@ -34,7 +34,7 @@
   4. Ubah FAKTOR_KALIBRASI di bawah, upload ulang, cek lagi sampai
      angka LCD sama dengan multimeter (selisih di bawah 2 volt).
 
-  Video penjelasan (60 detik): link menyusul setelah upload
+  Video penjelasan (60 detik): https://youtube.com/shorts/GoKdqrEmz7E
   Repo: https://github.com/oerban70-cloud/pengukur-tegangan-pln-zmpt101b
 */
 
