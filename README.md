@@ -9,7 +9,7 @@ di LCD tiap setengah detik — lengkap dengan peringatan kalau angkanya di
 luar batas wajar.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/GoKdqrEmz7E
 
 ## PERINGATAN KESELAMATAN — BACA DULU
 
